@@ -85,10 +85,6 @@ function App() {
             探す時間を減らして、もっと快適に。<br/>
             MYシリーズで、日々の暮らしをシンプルに。
           </p>
-          <a className="blue-button" href="#products">
-            ダウンロードはこちらから
-            <span aria-hidden="true">↓</span>
-          </a>
           <p className="quiet hero-note">
             Google Play · Android対応
           </p>
