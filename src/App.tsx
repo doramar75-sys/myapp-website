@@ -76,15 +76,72 @@ function App() {
       <section className="hero-v4 wrap" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow"><span/> Android対応 · 基本無料・広告なし</p>
+
           <h1 id="hero-title">
             <span>世の中から、</span>
             <span className="accent">めんどくさいをなくそう。</span>
           </h1>
+
           <p className="hero-lead">
             アプリも、写真も、書類も。<br/>
             探す時間を減らして、もっと快適に。<br/>
             MYシリーズで、日々の暮らしをシンプルに。
           </p>
+
+          <div style={{
+            border: '1px solid rgba(255,255,255,.15)',
+            borderRadius: 16,
+            padding: '18px 20px',
+            marginTop: 24,
+            background: 'rgba(255,255,255,.04)'
+          }}>
+            <div style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 12,
+              marginBottom: 12
+            }}>
+              <img
+                src={`${base}myapp-icon.webp`}
+                alt="MYAPP"
+                style={{
+                  width: 42,
+                  height: 42,
+                  borderRadius: 10,
+                  objectFit: 'contain'
+                }}
+              />
+              <span style={{
+                fontSize: 24,
+                color: '#8be8fc'
+              }}>↔</span>
+              <img
+                src={`${base}myfiles-icon.webp`}
+                alt="MYファイルズ"
+                style={{
+                  width: 42,
+                  height: 42,
+                  borderRadius: 10,
+                  objectFit: 'contain'
+                }}
+              />
+            </div>
+
+            <strong style={{ fontSize: 18 }}>
+              2つのアプリで、もっと便利に。
+            </strong>
+
+            <p style={{
+              fontSize: 14,
+              lineHeight: 1.85,
+              margin: '8px 0 0'
+            }}>
+              MYAPPとMYファイルズは、それぞれ単独でもご利用いただけます。
+              両方をインストールすることで、アプリ・写真・書類・日常の記録を
+              紐付けて、さらに便利にご利用いただけます。
+            </p>
+          </div>
+
           <p className="quiet hero-note">
             Google Play · Android対応
           </p>
@@ -142,10 +199,6 @@ function App() {
             </article>
           )}
         </div>
-
-        <p className="quiet release-note">
-          それぞれ単独でも利用できますが、2つのアプリを組み合わせることで、さらに便利にご利用いただけます。
-        </p>
       </section>
 
       <section className="wrap mission">
