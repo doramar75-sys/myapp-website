@@ -1,7 +1,453 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>使い方ガイド | MYAPP・MYFILES</title><style>
-:root{color-scheme:dark;font-family:"Segoe UI","Noto Sans JP",Meiryo,sans-serif;background:#070d1c;color:#edf4ff;line-height:1.85}*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#070d1c,#0d1528);min-height:100vh}a{color:#8be8fc;text-underline-offset:4px}a:focus-visible{outline:2px solid #22d3ee;outline-offset:5px}.wrap{max-width:960px;width:calc(100% - 40px);margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff14;gap:12px}header a{text-decoration:none}.brand{font-weight:800;font-size:21px;color:white;letter-spacing:.07em}h1{font-weight:800;font-size:clamp(28px,5vw,44px);line-height:1.4;margin:20px 0 12px}h2{font-size:clamp(22px,3vw,30px);line-height:1.4;margin:0 0 16px;font-weight:800}h3{font-size:18px;color:#b5e9ff;margin:25px 0 5px}p{margin:8px 0 16px;color:#bacbe2}main{padding-block:28px 40px}.jump{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 32px}.jump a{padding:10px 16px;border:1px solid #ffffff20;border-radius:12px;text-decoration:none;background:#ffffff09;font-weight:700}.panel{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.05);backdrop-filter:blur(20px);border-radius:24px;padding:clamp(20px,4vw,38px);margin-bottom:24px;scroll-margin-top:16px}.title{display:flex;align-items:center;gap:14px}.title img{width:48px;height:48px;border-radius:13px}.title h2{margin:0}.note{border-left:3px solid #22d3ee;padding:10px 16px;margin:18px 0;color:#c9dded;background:#22d3ee0b}.note p{margin:0}.apk{display:inline-block;text-decoration:none;background:linear-gradient(135deg,#22d3ee,#2563eb);color:white;font-weight:800;padding:12px 20px;border-radius:14px;box-shadow:0 10px 30px #2563eb66;margin:8px 0 12px}ol,ul{padding-left:24px;color:#d7e3f5}li{margin:7px 0}footer{border-top:1px solid #ffffff14;padding:20px 0;color:#9bacc4;font-size:13px}@media(max-width:480px){header{font-size:13px}.panel{border-radius:18px}.jump{gap:8px}.jump a{font-size:13px;padding:8px 12px}}
-</style></head><body><header class="wrap"><a class="brand" href="./">MYAPP</a><a href="./">← トップページ</a></header><main class="wrap"><h1>使い方ガイド</h1><p>MYAPPとMYFILESを使い始める方法、基本操作、ご利用前の注意事項をご案内します。</p><nav class="jump" aria-label="ガイドの目次"><a href="#install">インストール</a><a href="#myapp">MYAPP</a><a href="#myfiles">MYFILES</a><a href="#safety">注意事項</a></nav>
-<section class="panel" id="install"><h2>01　インストール</h2><p>現在はAndroid向けの初期テスト版です。Google Playからの配信は今後予定しています。</p><ol><li>公式トップページから使いたいアプリのAPKをダウンロードします。</li><li>ダウンロードしたAPKを開きます。Androidが確認を求める場合は、配布元がこの公式サイトのGitHub Releasesであることを確認したうえで、利用しているブラウザーなどに必要なインストール許可を与えます。</li><li>インストールを完了し、アプリを開きます。インストールが終わったら不要な提供元のインストール許可を解除できます。</li></ol><div class="note"><p>以前のデバッグ版とは署名が異なるため、上書きできない場合があります。アンインストールするとアプリ内の設定やスキャン書類が失われる場合があります。必要なデータを別途保存し、開けることを確認してから操作してください。</p></div></section>
-<section class="panel" id="myapp"><div class="title"><img src="myapp-icon.png" alt=""><h2>02　MYAPP</h2></div><p>アプリの整理・検索をまとめて、必要なアプリにすばやくアクセスするランチャーです。</p><h3>カテゴリーとフォルダで整理する</h3><ol><li>カテゴリーの「＋」から使いたい分類を追加します。</li><li>アプリアイコンを長押しし、移動したいカテゴリーへドラッグします。</li><li>関連するアプリをフォルダにまとめることもできます。</li></ol><h3>検索する</h3><p>「アプリ検索」に名前を入力すると登録アプリを絞り込めます。「Google検索」はWeb検索に使います。</p><h3>ホームアプリと生活メモ</h3><p>設定からMYAPPをホームアプリとして使用できます。普段のホームアプリのまま、MYAPPを通常アプリとして使うことも可能です。生活メモ・予定を活用して予定を管理できます。</p><h3>MYFILESへ切り替える</h3><p>MYFILESを別途インストールすると、MYAPPのMYFILESボタンからファイル管理へ移動できます。</p><a class="apk" href="https://github.com/doramar75-sys/myapp-website/releases/download/test-2026-11-22/app-release.apk">MYAPPをダウンロード ↓</a></section>
-<section class="panel" id="myfiles"><div class="title"><img src="myfiles-icon.png" alt=""><h2>03　MYFILES</h2></div><p>写真・動画・書類をカテゴリーに分け、必要なときに探して利用するファイル管理アプリです。単独でも利用できます。</p><h3>ファイルを読み込む</h3><ol><li>「取込」を開き、「ファイルの追加」または「Googleフォト」を選びます。</li><li>端末内のフォルダやファイル、または選択画面から写真・動画を選びます。</li><li>確認画面で読み込みを確定します。登録内容を収納庫などで確認してください。</li></ol><h3>カテゴリーで整理・検索</h3><p>カテゴリーを作り、写真などを長押しして移動します。上部の検索窓はMYFILESに登録したファイルが対象です。削除時には対象をよく確認し、大切なファイルはバックアップしてください。</p><h3>紙の書類をスキャンする</h3><ol><li>「スキャン」を押し、書類を撮影します。</li><li>用途に合った保存形式（PDFまたはJPEG）を選びます。</li><li>証明写真や身分証など、画像形式が必要な場合はJPEGを利用します。既存のPDFもJPEG保存できます。</li></ol><h3>Google Driveへ保存・検索</h3><p>「Drive」からGoogleアカウントを連携し、保存したいファイルを選択してアップロードします。Driveの画面ではMYFILESから保存したファイルや個別にアクセスを許可されたファイルを検索できます。Drive全体を検索する機能ではありません。</p><h3>メール添付・外部サイトへの提出</h3><ol><li>メールや提出先サイトの「ファイルを選択」を開きます。</li><li>Android標準のファイル選択画面のメニューからMYFILESを選択します。</li><li>カテゴリー内の写真や書類を選び、提出前に内容を確認します。</li></ol><p>写真専用の選択画面など、相手のアプリによってはMYFILESが選べない場合があります。画像だけを受け付ける画面ではPDFは表示されないことがあります。</p><a class="apk" href="https://github.com/doramar75-sys/myapp-website/releases/download/test-2026-11-22/myfiles-release.apk">MYFILESをダウンロード ↓</a></section>
-<section class="panel" id="safety"><h2>04　ご利用前の注意事項</h2><ul><li>両アプリは初期テスト版です。不具合や使用環境による制限が残っている可能性があります。</li><li>アプリ内のスキャン書類や分類情報は、アプリの削除や初期化で失われる場合があります。重要なデータは別途バックアップしてください。</li><li>Google Drive連携では利用者自身のGoogleアカウントでアクセス許可を行います。公開前の認証設定によっては連携できない場合があります。</li><li>不具合報告に免許証などの個人情報を添付しないでください。</li></ul><p>お問い合わせ・改善提案：<a href="mailto:myapp.team2026@gmail.com">myapp.team2026@gmail.com</a></p></section></main><footer class="wrap">© MYAPP　<a href="./">トップページへ</a></footer></body></html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方ガイド | MYシリーズ</title>
+<style>
+:root{color-scheme:dark;font-family:"Segoe UI","Noto Sans JP",Meiryo,sans-serif;background:#070d1c;color:#edf4ff;line-height:1.85}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#070d1c,#0d1528);min-height:100vh}
+a{color:#8be8fc;text-underline-offset:4px}
+a:focus-visible{outline:2px solid #22d3ee;outline-offset:5px}
+.wrap{max-width:960px;width:calc(100% - 40px);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff14;gap:12px}
+header a{text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:white;letter-spacing:.07em}
+.brand img{width:36px;height:36px;border-radius:10px}
+h1{font-weight:800;font-size:clamp(28px,5vw,44px);line-height:1.4;margin:20px 0 12px}
+h2{font-size:clamp(22px,3vw,30px);line-height:1.4;margin:0 0 16px;font-weight:800}
+h3{font-size:18px;color:#b5e9ff;margin:25px 0 5px}
+p{margin:8px 0 16px;color:#bacbe2}
+main{padding-block:28px 40px}
+.jump{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 32px}
+.jump a{padding:10px 16px;border:1px solid #ffffff20;border-radius:12px;text-decoration:none;background:#ffffff09;font-weight:700}
+.panel{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.05);backdrop-filter:blur(20px);border-radius:24px;padding:clamp(20px,4vw,38px);margin-bottom:24px;scroll-margin-top:16px}
+.title{display:flex;align-items:center;gap:14px}
+.title img{width:48px;height:48px;border-radius:13px}
+.title h2{margin:0}
+.note{border-left:3px solid #22d3ee;padding:10px 16px;margin:18px 0;color:#c9dded;background:#22d3ee0b}
+.note p{margin:0}
+.download{display:inline-block;text-decoration:none;background:linear-gradient(135deg,#22d3ee,#2563eb);color:white;font-weight:800;padding:12px 20px;border-radius:14px;box-shadow:0 10px 30px #2563eb66;margin:8px 0 12px}
+ol,ul{padding-left:24px;color:#d7e3f5}
+li{margin:7px 0}
+footer{border-top:1px solid #ffffff14;padding:20px 0;color:#9bacc4;font-size:13px}
+@media(max-width:480px){
+header{font-size:13px}
+.panel{border-radius:18px}
+.jump{gap:8px}
+.jump a{font-size:13px;padding:8px 12px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="wrap">
+  <a class="brand" href="./">
+    <img src="myapp-icon.png" alt="">
+    MYシリーズ
+  </a>
+  <a href="./">← トップページ</a>
+</header>
+
+<main class="wrap">
+
+<h1>使い方ガイド</h1>
+
+<p>
+MYAPPとMYファイルズの基本操作や便利な機能をご紹介します。
+どちらも基本無料・広告なしでご利用いただけます。
+</p>
+
+<nav class="jump" aria-label="ガイドの目次">
+  <a href="#install">インストール</a>
+  <a href="#myapp">MYAPP</a>
+  <a href="#myfiles">MYファイルズ</a>
+  <a href="#link">紐付け</a>
+  <a href="#backup">バックアップ</a>
+  <a href="#safety">注意事項</a>
+</nav>
+
+<section class="panel" id="install">
+
+<h2>01　インストール</h2>
+
+<p>
+MYAPPとMYファイルズは、Android向けアプリとしてGoogle Playで配信しています。
+</p>
+
+<ol>
+  <li>以下のボタンからGoogle Playを開きます。</li>
+  <li>「インストール」を押します。</li>
+  <li>インストール完了後、アプリを開きます。</li>
+  <li>利用する機能に応じて、必要なアクセス権限を許可してください。</li>
+</ol>
+
+<a class="download"
+href="https://play.google.com/store/apps/details?id=com.smartlauncher.pixel"
+target="_blank" rel="noopener noreferrer">
+MYAPPをダウンロード ↓
+</a>
+
+<a class="download"
+href="https://play.google.com/store/apps/details?id=com.myfiles.organizer"
+target="_blank" rel="noopener noreferrer">
+MYファイルズをダウンロード ↓
+</a>
+
+<div class="note">
+<p>
+それぞれ単独でも利用できますが、2つのアプリを組み合わせることで、さらに便利にご利用いただけます。
+</p>
+</div>
+
+<div class="note">
+<p>
+以前のテスト版や開発版から移行する場合は、必要なデータをバックアップしてから操作してください。
+アプリのアンインストールによって、設定や保存データが失われる場合があります。
+</p>
+</div>
+
+</section>
+
+<section class="panel" id="myapp">
+
+<div class="title">
+  <img src="myapp-icon.png" alt="">
+  <h2>02　MYAPP</h2>
+</div>
+
+<p>
+使いたいアプリをすぐに見つけるためのランチャーです。
+アプリの整理だけでなく、日常生活の記録や管理にも利用できます。
+</p>
+
+<h3>カテゴリーとフォルダで整理する</h3>
+
+<ol>
+  <li>カテゴリーの「＋」から使いたい分類を追加します。</li>
+  <li>アプリアイコンを長押しし、移動したいカテゴリーへドラッグします。</li>
+  <li>関連するアプリをフォルダにまとめることもできます。</li>
+</ol>
+
+<h3>アプリを検索する</h3>
+
+<p>
+「アプリ検索」に名前を入力すると、アプリを絞り込めます。
+「Google検索」はWeb検索に利用できます。
+</p>
+
+<h3>ホームアプリとして使う</h3>
+
+<p>
+設定からMYAPPをホームアプリとして使用できます。
+普段のホームアプリを変更せず、通常のアプリとして利用することも可能です。
+</p>
+
+<h3>メモ・予定管理</h3>
+
+<p>
+日常のメモや忘れたくない予定を登録できます。
+必要な情報をまとめて管理しましょう。
+</p>
+
+<h3>収支管理</h3>
+
+<p>
+カレンダーから日付を選び、収入や支出を記録できます。
+日々のお金の動きや月ごとの収支を確認できます。
+</p>
+
+<h3>勤務シフト</h3>
+
+<p>
+勤務シフトの管理に利用できます。
+MYファイルズと紐付けることで、勤務表などの関連資料にもアクセスできます。
+</p>
+
+<h3>健康管理</h3>
+
+<p>
+カレンダーから日付を選び、体重・血圧・歩数などの日常の健康情報を記録できます。
+</p>
+
+<ul>
+  <li>歩数の自動計測</li>
+  <li>体重・血圧などの記録</li>
+  <li>グラフによる記録の推移の確認</li>
+  <li>健康に関するメモの保存</li>
+</ul>
+
+<p>
+グラフは必要なときだけ表示できます。
+歩数の自動計測には身体活動へのアクセス許可が必要です。
+端末や動作状況によって計測結果が異なる場合があります。
+</p>
+
+<div class="note">
+<p>
+健康管理機能は個人の日常記録を目的としています。
+医療上の診断・治療・疾病の予防を目的としたものではありません。
+</p>
+</div>
+
+<h3>電卓・時計</h3>
+
+<p>
+画面上部から電卓や時計の機能を利用できます。
+必要に応じて設定から表示を変更できます。
+</p>
+
+<h3>プラグイン</h3>
+
+<p>
+必要な機能を選んで利用できます。
+自分の生活に合わせてMYAPPを活用してください。
+</p>
+
+<a class="download"
+href="https://play.google.com/store/apps/details?id=com.smartlauncher.pixel"
+target="_blank" rel="noopener noreferrer">
+Google PlayでMYAPPをダウンロード ↓
+</a>
+
+</section>
+
+<section class="panel" id="myfiles">
+
+<div class="title">
+  <img src="myfiles-icon.png" alt="">
+  <h2>03　MYファイルズ</h2>
+</div>
+
+<p>
+写真・動画・スクリーンショット・書類などを整理し、
+必要なファイルをすぐに見つけるためのアプリです。
+</p>
+
+<h3>ファイルを読み込む</h3>
+
+<ol>
+  <li>「取込」を開きます。</li>
+  <li>端末内のファイルや写真などを選択します。</li>
+  <li>読み込みを確定し、収納庫などで確認します。</li>
+</ol>
+
+<h3>写真・スクリーンショットの自動登録</h3>
+
+<p>
+設定から写真、スクリーンショット、動画、画面録画などの自動登録を設定できます。
+</p>
+
+<div class="note">
+<p>
+自動登録されない場合は、設定画面で対象の自動登録を一度OFFにして、再度ONにしてください。
+必要な写真・動画へのアクセス権限も確認してください。
+</p>
+</div>
+
+<h3>タグとフォルダで整理する</h3>
+
+<p>
+用途に合わせてタグを作成し、写真や書類などを分類できます。
+ファイルを長押しして移動することで、必要な情報をまとめられます。
+</p>
+
+<h3>OCRによる文字認識・検索</h3>
+
+<p>
+画像や対応する書類から文字を認識し、検索に利用できます。
+ファイル名が分からなくても、認識された文字から探すことができます。
+</p>
+
+<p>
+画像の状態などによっては、文字が正しく認識されない場合があります。
+</p>
+
+<h3>紙の書類をスキャンする</h3>
+
+<ol>
+  <li>「スキャン」を押し、書類を撮影します。</li>
+  <li>PDFまたはJPEGの保存形式を選びます。</li>
+  <li>保存した書類を確認します。</li>
+</ol>
+
+<p>
+画像形式が必要な場合はJPEGを利用できます。
+既存のPDFをJPEGとして保存する機能もあります。
+</p>
+
+<h3>画像・PDFを連続して閲覧する</h3>
+
+<p>
+画像やPDFを開いた状態で、左右にスワイプすると次の画像やページへ移動できます。
+</p>
+
+<p>
+画像とPDFが混在していても、対応するファイルを順番に閲覧できます。
+ファイルを一つずつ閉じて開き直す必要がありません。
+</p>
+
+<h3>Google Driveへ保存・検索</h3>
+
+<p>
+「Drive」からGoogleアカウントを連携し、ファイルをアップロードできます。
+MYファイルズから保存したファイルや、個別にアクセスを許可されたファイルを利用できます。
+</p>
+
+<p>
+Google Drive全体を検索する機能ではありません。
+</p>
+
+<h3>メール添付・外部サイトへの提出</h3>
+
+<ol>
+  <li>メールや提出先サイトの「ファイルを選択」を開きます。</li>
+  <li>対応するAndroid標準のファイル選択画面からMYファイルズを選択します。</li>
+  <li>必要な写真や書類を選択します。</li>
+  <li>送信・提出前に内容を確認してください。</li>
+</ol>
+
+<p>
+相手のアプリやファイル選択画面によっては、MYファイルズを選択できない場合があります。
+画像のみを受け付ける画面ではPDFが表示されないことがあります。
+</p>
+
+<a class="download"
+href="https://play.google.com/store/apps/details?id=com.myfiles.organizer"
+target="_blank" rel="noopener noreferrer">
+Google PlayでMYファイルズをダウンロード ↓
+</a>
+
+</section>
+
+<section class="panel" id="link">
+
+<h2>04　2つのアプリを紐付ける</h2>
+
+<p>
+MYシリーズは、アプリとファイルをひとつにつなぐことを目指しています。
+</p>
+
+<ol>
+  <li>MYAPPとMYファイルズの両方をインストールします。</li>
+  <li>MYAPPではカテゴリーを、MYファイルズではタグを作成します。</li>
+  <li>紐付け機能を利用して、関連するカテゴリーとタグを設定します。</li>
+  <li>設定したカテゴリーやタグから、関連する情報へ移動できます。</li>
+</ol>
+
+<h3>活用例</h3>
+
+<ul>
+  <li>収支管理：レシート・領収書・支払い明細</li>
+  <li>勤務シフト：勤務表・シフトのスクリーンショット</li>
+  <li>健康管理：健康診断の結果・健康に関する資料</li>
+  <li>仕事：業務アプリ・仕事に関する書類</li>
+  <li>旅行：地図アプリ・予約確認書・チケット</li>
+  <li>趣味：関連アプリ・写真・資料</li>
+</ul>
+
+<p>
+関連するアプリとファイルをまとめることで、
+必要な情報を探す時間を減らすことができます。
+</p>
+
+</section>
+
+<section class="panel" id="backup">
+
+<h2>05　バックアップと復元</h2>
+
+<p>
+大切なデータを失わないように、定期的なバックアップをおすすめします。
+</p>
+
+<h3>MYAPP</h3>
+
+<p>
+設定画面のバックアップ機能を利用して、必要なデータを保存してください。
+</p>
+
+<h3>MYファイルズ</h3>
+
+<ol>
+  <li>設定画面から「バックアップと復元」を開きます。</li>
+  <li>Google Driveを利用する場合は、Googleアカウントを連携します。</li>
+  <li>バックアップを実行します。</li>
+  <li>復元する場合は、対象のバックアップを選択します。</li>
+</ol>
+
+<p>
+以前に保存した対応するZIPファイルから復元することもできます。
+</p>
+
+<div class="note">
+<p>
+機種変更やアンインストールの前には、バックアップが正常に保存されていることを必ず確認してください。
+重要な写真や書類は、別の保存先にも保管することをおすすめします。
+</p>
+</div>
+
+</section>
+
+<section class="panel" id="safety">
+
+<h2>06　ご利用前の注意事項</h2>
+
+<ul>
+  <li>Androidのバージョンや端末によって、一部の機能に制限がある場合があります。</li>
+  <li>必要なアクセス権限が許可されていない場合、一部の機能を利用できません。</li>
+  <li>アプリの削除や初期化によって、設定や保存データが失われる場合があります。</li>
+  <li>重要なデータは定期的にバックアップしてください。</li>
+  <li>Google Drive連携には、利用者自身のGoogleアカウントとアクセス許可が必要です。</li>
+  <li>健康管理機能は医療機器ではなく、個人の日常記録を目的としています。</li>
+  <li>不具合報告には、免許証などの個人情報を含む画像を添付しないでください。</li>
+</ul>
+
+<p>
+詳しくは
+<a href="privacy.html">プライバシーポリシー</a>
+および
+<a href="terms.html">利用規約</a>
+をご確認ください。
+</p>
+
+<h3>お問い合わせ・改善提案</h3>
+
+<p>
+不具合や改善してほしい機能などがございましたら、お気軽にご連絡ください。
+</p>
+
+<p>
+<a href="mailto:myapp.team2026@gmail.com">
+myapp.team2026@gmail.com
+</a>
+</p>
+
+</section>
+
+<section class="panel">
+
+<h2>世の中から、めんどくさいをなくそう。</h2>
+
+<p>
+日々の暮らしを、もっとシンプルに。
+</p>
+
+<a href="./">公式トップページへ戻る →</a>
+
+</section>
+
+</main>
+
+<footer class="wrap">
+© MYシリーズ　
+<a href="./">トップページ</a>　
+<a href="privacy.html">プライバシーポリシー</a>　
+<a href="terms.html">利用規約</a>
+</footer>
+
+</body>
+</html>
