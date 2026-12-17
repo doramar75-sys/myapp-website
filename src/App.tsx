@@ -7,7 +7,7 @@ const products = [
   {
     id: 'myapp',
     name: 'MYAPP',
-    icon: 'myapp-icon.png',
+    icon: 'myapp-icon.webp',
     headline: '使いたいアプリが、すぐ見つかる。',
     features: [
       'カテゴリー・フォルダによるアプリ整理',
@@ -23,7 +23,7 @@ const products = [
   {
     id: 'myfiles',
     name: 'MYファイルズ',
-    icon: 'myfiles-icon.png',
+    icon: 'myfiles-icon.webp',
     headline: '写真も書類も、すぐ見つかる。',
     features: [
       '写真・書類・スクリーンショットの整理',
@@ -62,7 +62,7 @@ function App() {
   return <div className="brand-site" id="top">
     <header className="site-header wrap">
       <a className="wordmark" href="#top">
-        <img src={`${base}myapp-icon.png`} alt="" />
+        <img src={`${base}myapp-icon.webp`} alt="" />
         MYシリーズ
       </a>
       <nav aria-label="メインメニュー">
