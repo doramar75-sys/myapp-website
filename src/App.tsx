@@ -1,10 +1,41 @@
+
 import './App.css'
 
 const base = import.meta.env.BASE_URL
-const release = 'https://github.com/doramar75-sys/myapp-website/releases/download/test-2026-11-22/'
+
 const products = [
-  { id: 'myapp', name: 'MYAPP', icon: 'myapp-icon.png', headline: '使いたいアプリが、すぐ見つかる。', features: ['カテゴリー・フォルダ整理', 'アプリ検索・Google検索', '生活メモ・予定'], apk: 'app-release.apk' },
-  { id: 'myfiles', name: 'MYFILES', icon: 'myfiles-icon.png', headline: '写真も書類も、簡単に整理整頓。', features: ['写真・書類の分類・検索', 'スキャン・PDF / JPEG保存', 'Google Drive連携'], apk: 'myfiles-release.apk' },
+  {
+    id: 'myapp',
+    name: 'MYAPP',
+    icon: 'myapp-icon.png',
+    headline: '使いたいアプリが、すぐ見つかる。',
+    features: [
+      'カテゴリー・フォルダによるアプリ整理',
+      'アプリ検索・Google検索',
+      'メモ・予定管理',
+      '収支管理・勤務シフト',
+      '歩数・体重などの日常記録',
+      '電卓・時計',
+      'MYファイルズとの紐付け'
+    ],
+    url: 'https://play.google.com/store/apps/details?id=com.smartlauncher.pixel'
+  },
+  {
+    id: 'myfiles',
+    name: 'MYファイルズ',
+    icon: 'myfiles-icon.png',
+    headline: '写真も書類も、すぐ見つかる。',
+    features: [
+      '写真・書類・スクリーンショットの整理',
+      'スクリーンショット・写真の自動登録',
+      'OCRによる文字認識・検索',
+      'スキャン・PDF / JPEG保存',
+      '画像・PDFの連続スワイプ閲覧',
+      'Google Driveへのバックアップと復元',
+      'MYAPPとの紐付け'
+    ],
+    url: 'https://play.google.com/store/apps/details?id=com.myfiles.organizer'
+  },
 ]
 
 function FilesPreview() {
@@ -30,45 +61,183 @@ function FilesPreview() {
 function App() {
   return <div className="brand-site" id="top">
     <header className="site-header wrap">
-      <a className="wordmark" href="#top"><img src={`${base}myapp-icon.png`} alt="" />MYAPP</a>
-      <nav aria-label="メインメニュー"><a href="#products">製品紹介</a><a href={`${base}usage.html`}>使い方ガイド</a><a href="#contact">お問い合わせ</a></nav>
+      <a className="wordmark" href="#top">
+        <img src={`${base}myapp-icon.png`} alt="" />
+        MYシリーズ
+      </a>
+      <nav aria-label="メインメニュー">
+        <a href="#products">アプリ紹介</a>
+        <a href={`${base}usage.html`}>使い方ガイド</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
     </header>
+
     <main>
       <section className="hero-v4 wrap" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <p className="eyebrow"><span/> Android向け · 初期テスト版</p>
-          <h1 id="hero-title"><span>スマートフォンを、</span><span className="accent">もっと便利に。</span></h1>
-          <p className="hero-lead">アプリも、写真も、書類も。<br/>必要な情報へ、より早く、よりシンプルに。</p>
-          <a className="blue-button" href="#products">ダウンロード <span aria-hidden="true">↓</span></a>
-          <p className="quiet hero-note">Android対応　·　当面無料</p>
+          <p className="eyebrow"><span/> Android対応 · 基本無料・広告なし</p>
+          <h1 id="hero-title">
+            <span>世の中から、</span>
+            <span className="accent">めんどくさいをなくそう。</span>
+          </h1>
+          <p className="hero-lead">
+            アプリも、写真も、書類も。<br/>
+            探す時間を減らして、もっと快適に。<br/>
+            MYシリーズで、日々の暮らしをシンプルに。
+          </p>
+          <a className="blue-button" href="#products">
+            ダウンロードはこちらから
+            <span aria-hidden="true">↓</span>
+          </a>
+          <p className="quiet hero-note">
+            Google Play · Android対応
+          </p>
         </div>
-        <div className="hero-art" aria-label="MYAPPの実際の画面とMYFILESの表示イメージ">
+
+        <div className="hero-art" aria-label="MYシリーズの画面イメージ">
           <div className="orbit" aria-hidden="true"/>
           <div className="phone phone-back"><FilesPreview/></div>
-          <div className="phone phone-front"><img src={`${base}myapp-screen.png`} alt="MYAPPのアプリ画面" /></div>
-          <span className="art-label">MYAPP / MYFILES（MYFILESは表示イメージ）</span>
+          <div className="phone phone-front">
+            <img src={`${base}myapp-screen.png`} alt="MYAPPのアプリ画面" />
+          </div>
+          <span className="art-label">
+            MYAPP / MYファイルズ（画面イメージ）
+          </span>
         </div>
       </section>
-      <section className="wrap products-v4" id="products" aria-label="製品紹介・ダウンロード">
-        <div className="section-line"><h2>2つのアプリで、もっと快適に。</h2><a href={`${base}usage.html`}>使い方ガイド →</a></div>
+
+      <section className="wrap products-v4" id="products" aria-label="アプリ紹介・ダウンロード">
+        <div className="section-line">
+          <h2>2つのアプリで、もっと快適に。</h2>
+          <a href={`${base}usage.html`}>使い方ガイド →</a>
+        </div>
+
         <div className="product-grid">
-          {products.map(product => <article className="glass product-card" id={product.id} key={product.id}>
-            <div className="product-title"><img src={`${base}${product.icon}`} alt=""/><div><h3>{product.name}</h3><p>{product.headline}</p></div></div>
-            <ul className="pr-list">{product.features.map(feature => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
-            <a className="blue-button product-download" href={`${release}${product.apk}`}>{product.name}をダウンロード <span aria-hidden="true">↓</span></a>
-            <div className="card-footer"><span>Android APK · テスト版</span><a href={`${base}usage.html#${product.id}`}>使い方 →</a></div>
-          </article>)}
+          {products.map(product =>
+            <article className="glass product-card" id={product.id} key={product.id}>
+              <div className="product-title">
+                <img src={`${base}${product.icon}`} alt=""/>
+                <div>
+                  <h3>{product.name}</h3>
+                  <p>{product.headline}</p>
+                </div>
+              </div>
+
+              <ul className="pr-list">
+                {product.features.map(feature =>
+                  <li key={feature}>
+                    <span aria-hidden="true">✓</span>{feature}
+                  </li>
+                )}
+              </ul>
+
+              <a className="blue-button product-download"
+                href={product.url}
+                target="_blank"
+                rel="noopener noreferrer">
+                Google Playでダウンロード
+                <span aria-hidden="true">↓</span>
+              </a>
+
+              <div className="card-footer">
+                <span>基本無料 · 広告なし</span>
+                <a href={`${base}usage.html#${product.id}`}>使い方 →</a>
+              </div>
+            </article>
+          )}
         </div>
-        <p className="quiet release-note">それぞれ単独でも、連携しても使えます。テスト版のため、大切なデータは別途バックアップしてください。</p>
+
+        <p className="quiet release-note">
+          それぞれ単独でも利用できますが、2つのアプリを組み合わせることで、さらに便利にご利用いただけます。
+        </p>
       </section>
+
+      <section className="wrap mission">
+        <h2>アプリとファイルを、<span className="accent">ひとつにつなぐ。</span></h2>
+        <p>
+          MYAPPでアプリや日常の記録を整理。<br/>
+          MYファイルズで写真や書類を整理。<br/>
+          カテゴリーとタグを紐付けて、必要な情報へすぐにアクセスできます。
+        </p>
+      </section>
+
       <section className="wrap extra-v4" aria-label="その他のご案内">
-        <details className="glass"><summary><span>プラグイン</span><span className="plus">＋</span></summary><p>必要な機能を、少しずつ追加していきます。</p></details>
-        <details className="glass"><summary><span>オーダーメイド</span><span className="plus">＋</span></summary><p>日常で感じる不便や、欲しいアプリのアイデアを募集しています。制作の可否や条件は個別に検討します。</p><a href="mailto:myapp.team2026@gmail.com?subject=MYAPP%20オーダーメイド相談">メールで相談する →</a></details>
-        <details className="glass" id="contact"><summary><span>お問い合わせ</span><span className="plus">＋</span></summary><p>不具合報告・改善提案・ご質問はこちらへ。</p><a href="mailto:myapp.team2026@gmail.com">myapp.team2026@gmail.com</a></details>
+
+        <details className="glass">
+          <summary>
+            <span>初めてご利用の方へ</span>
+            <span className="plus">＋</span>
+          </summary>
+          <p>
+            MYファイルズで写真やスクリーンショットが自動登録されない場合は、
+            設定画面から対象の自動登録を一度OFFにして、再度ONにしてください。
+            必要なアクセス権限も許可してください。
+          </p>
+          <p>
+            大切なデータは定期的にバックアップすることをおすすめします。
+          </p>
+        </details>
+
+        <details className="glass">
+          <summary>
+            <span>プラグイン</span>
+            <span className="plus">＋</span>
+          </summary>
+          <p>
+            メモ・予定、収支管理、勤務シフト、日常の健康記録、
+            電卓、時計など、必要な機能をご利用いただけます。
+          </p>
+          <p>
+            健康記録は個人の日常記録を目的としたものであり、
+            医療上の診断や治療を目的としたものではありません。
+          </p>
+        </details>
+
+        <details className="glass">
+          <summary>
+            <span>オーダーメイド</span>
+            <span className="plus">＋</span>
+          </summary>
+          <p>
+            こんな機能が欲しい。こんな作業をもっと簡単にしたい。
+            日常の不便や改善アイデアを募集しています。
+          </p>
+          <p>
+            個別の専用機能やオーダーメイド開発についてもご相談いただけます。
+            制作の可否や費用は個別にご案内します。
+          </p>
+          <a href="mailto:myapp.team2026@gmail.com?subject=MYAPP%20オーダーメイド相談">
+            メールで相談する →
+          </a>
+        </details>
+
+        <details className="glass" id="contact">
+          <summary>
+            <span>お問い合わせ</span>
+            <span className="plus">＋</span>
+          </summary>
+          <p>不具合報告・改善提案・ご質問はこちらへ。</p>
+          <a href="mailto:myapp.team2026@gmail.com">
+            myapp.team2026@gmail.com
+          </a>
+        </details>
+
       </section>
-      <section className="wrap mission"><h2>世の中から、<span className="accent">めんどくさいをなくそう。</span></h2><p>日々の暮らしを、もっとシンプルに。</p></section>
+
+      <section className="wrap mission">
+        <h2>世の中から、<span className="accent">めんどくさいをなくそう。</span></h2>
+        <p>日々の暮らしを、もっとシンプルに。</p>
+      </section>
     </main>
-    <footer className="wrap site-footer" style={{ flexWrap: 'wrap', gap: 12 }}><span>© MYAPP</span><div style={{ display: 'flex', flexWrap: 'wrap', gap: 14 }}><a href={`${base}usage.html`}>使い方・ご利用前の注意事項</a><a href={`${base}privacy.html`}>プライバシーポリシー</a><a href={`${base}terms.html`}>利用規約</a></div></footer>
+
+    <footer className="wrap site-footer" style={{ flexWrap: 'wrap', gap: 12 }}>
+      <span>© MYシリーズ</span>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14 }}>
+        <a href={`${base}usage.html`}>使い方・ご利用前の注意事項</a>
+        <a href={`${base}privacy.html`}>プライバシーポリシー</a>
+        <a href={`${base}terms.html`}>利用規約</a>
+      </div>
+    </footer>
   </div>
 }
 
