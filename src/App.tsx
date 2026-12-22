@@ -69,6 +69,7 @@ function App() {
         <a href="#products">アプリ紹介</a>
         <a href={`${base}usage.html`}>使い方ガイド</a>
         <a href="#contact">お問い合わせ</a>
+        <a href={`${base}en/`} hrefLang="en">English</a>
       </nav>
     </header>
 
